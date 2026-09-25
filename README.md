@@ -83,7 +83,7 @@ The pipeline systematically evaluates **Logistic Regression** vs. **K-Nearest Ne
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/logreg-vs-knn-sensor-analytics.git
+   git clone https://github.com/nishadgahukar007-debug/logreg-vs-knn-sensor-analytics.git
    cd logreg-vs-knn-sensor-analytics
    ```
 
